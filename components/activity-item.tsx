@@ -53,6 +53,7 @@ const styles = StyleSheet.create({
   },
   completed: {
     opacity: 0.8,
+    textDecorationLine: 'line-through',
   },
   checkWrapper: {
     width: 28,
